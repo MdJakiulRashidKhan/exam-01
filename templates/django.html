@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Recommendation</title>
+  </head>
+  <body>
+    <h1>Today's Weather Recommendation</h1>
+    <p>Temperature: {{ temperature }}°C</p>
+
+    {% if temperature >= 35 %}
+    <p style="color: red">
+      It's very hot! Stay hydrated and avoid going outside.
+    </p>
+    {% elif temperature >= 25 %}
+    <p style="color: orange">
+      The weather is warm. Perfect for outdoor activities.
+    </p>
+    {% elif temperature >= 15 %}
+    <p style="color: blue">
+      It's a bit cool. Take a light jacket if you go out.
+    </p>
+    {% else %}
+    <p style="color: gray">It's cold! Wear warm clothes and stay safe.</p>
+    {% endif %}
+  </body>
+</html>

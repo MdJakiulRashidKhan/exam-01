@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration</title>
+  </head>
+  <body>
+    <h1>User Registration Form</h1>
+
+    <form method="post">
+      {% csrf_token %}
+
+      <label for="name">Full Name:</label><br />
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <label for="username">Username:</label><br />
+      <input type="text" id="username" name="username" required /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br /><br />
+
+      <label for="phone">Phone:</label><br />
+      <input type="tel" id="phone" name="phone" required /><br /><br />
+
+      <label for="password">Password:</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+      /><br /><br />
+
+      <label for="confirm_password">Confirm Password:</label><br />
+      <input
+        type="password"
+        id="confirm_password"
+        name="confirm_password"
+        required
+      /><br /><br />
+
+      <label>Gender:</label><br />
+      <input type="radio" name="gender" value="Male" /> Male
+      <input type="radio" name="gender" value="Female" /> Female
+      <input type="radio" name="gender" value="Other" /> Other<br /><br />
+
+      <label for="dob">Date of Birth:</label><br />
+      <input type="date" id="dob" name="dob" /><br /><br />
+
+      <label for="address">Address:</label><br />
+      <textarea id="address" name="address" rows="3"></textarea><br /><br />
+
+      <label for="city">City:</label><br />
+      <input type="text" id="city" name="city" /><br /><br />
+
+      <label for="country">Country:</label><br />
+      <select id="country" name="country">
+        <option value="Bangladesh">Bangladesh</option>
+        <option value="India">India</option>
+        <option value="Pakistan">Pakistan</option>
+        <option value="Nepal">Nepal</option></select
+      ><br /><br />
+
+      <input type="checkbox" id="terms" name="terms" required />
+      <label for="terms"> I agree to the Terms & Conditions</label><br /><br />
+
+      <button type="submit">Register</button>
+    </form>
+  </body>
+</html>
